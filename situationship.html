@@ -1,0 +1,205 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Post-Situationship Exit Survey</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>Post-Situationship Exit Survey</h1>
+        <p>Department of Romantic Affairs & Emotional Quality Assurance</p>
+    </header>
+
+    <main>
+        <form id="survey" action="https://formspree.io/f/xwlbobkg" method="POST"></form>
+
+        <input type="hidden" name="_subject" 
+       value="New Post-Situationship Exit Survey Response">
+
+       <input type="text" name="_gotcha" style="display:none">
+
+            <p class="intro">
+                Thank you for your participation in this temporary romantic
+                arrangement. Your feedback is valuable and will be used
+                to improve future romantic endeavors.
+
+                Participation is voluntary, and responses will be delivered
+                directly to the Department of Romantic Affairs.
+            </p>
+
+            <fieldset>
+                <legend>1. General Information</legend>
+
+                <label for="name">Name (Optional)</label>
+                <input type="text" id="name" name="name">
+
+                <label for="duration">Duration of Situationship</label>
+                <select id="duration" name="duration">
+                    <option value="">Select an option</option>
+                    <option>Less than a week</option>
+                    <option>1–4 weeks</option>
+                    <option>1–3 months</option>
+                    <option>3–6 months</option>
+                    <option>6+ months</option>
+                    <option>Longer than it should have been</option>
+                </select>
+
+                <label for="status">How would you classify our relationship?</label>
+                <select id="status" name="status">
+                    <option value="">Select an option</option>
+                    <option>Talking stage</option>
+                    <option>Casual dating</option>
+                    <option>Unofficial relationship</option>
+                    <option>Emotionally confusing friendship</option>
+                    <option>Temporary lapse in judgment</option>
+                    <option>Still under investigation</option>
+                </select>
+            </fieldset>
+
+            <fieldset>
+                <legend>2. Performance Evaluation</legend>
+
+                <p>Rate the following from 1 (Poor) to 5 (Excellent).</p>
+
+                <label for="communication">Communication</label>
+                <input type="range" id="communication"
+                       name="communication" min="1" max="5" value="3">
+
+                <label for="attraction">Physical Attraction</label>
+                <input type="range" id="attraction"
+                       name="attraction" min="1" max="5" value="3">
+
+                <label for="availability">Emotional Availability</label>
+                <input type="range" id="availability"
+                       name="availability" min="1" max="5" value="3">
+
+                <label for="humor">Sense of Humor</label>
+                <input type="range" id="humor"
+                       name="humor" min="1" max="5" value="3">
+
+                <label for="dates">Quality of Dates</label>
+                <input type="range" id="dates"
+                       name="dates" min="1" max="5" value="3">
+
+                <label for="effort">Overall Effort</label>
+                <input type="range" id="effort"
+                       name="effort" min="1" max="5" value="3">
+            </fieldset>
+
+            <fieldset>
+                <legend>3. Reason for Termination</legend>
+
+                <p>Please select all applicable reasons.</p>
+
+                <label>
+                    <input type="checkbox" name="reason" value="commitment">
+                    Fear of commitment
+                </label>
+
+                <label>
+                    <input type="checkbox" name="reason" value="chemistry">
+                    Lack of chemistry
+                </label>
+
+                <label>
+                    <input type="checkbox" name="reason" value="timing">
+                    Right person, wrong time
+                </label>
+
+                <label>
+                    <input type="checkbox" name="reason" value="communication">
+                    Poor communication
+                </label>
+
+                <label>
+                    <input type="checkbox" name="reason" value="other-person">
+                    Another candidate was selected
+                </label>
+
+                <label>
+                    <input type="checkbox" name="reason" value="expectations">
+                    Failure to meet expectations
+                </label>
+
+                <label>
+                    <input type="checkbox" name="reason" value="confusion">
+                    Neither party knew what was happening
+                </label>
+
+                <label>
+                    <input type="checkbox" name="reason" value="other">
+                    Other
+                </label>
+            </fieldset>
+
+            <fieldset>
+                <legend>4. Future Opportunities</legend>
+
+                <p>Would you consider reinstating this situationship?</p>
+
+                <label>
+                    <input type="radio" name="reinstatement" value="yes">
+                    Yes
+                </label>
+
+                <label>
+                    <input type="radio" name="reinstatement" value="maybe">
+                    Pending further negotiations
+                </label>
+
+                <label>
+                    <input type="radio" name="reinstatement" value="no">
+                    No
+                </label>
+
+                <label>
+                    <input type="radio" name="reinstatement" value="never">
+                    Under no foreseeable circumstances
+                </label>
+
+                <label for="recommendation">
+                    How likely are you to recommend me to a friend?
+                    (0–10)
+                </label>
+
+                <input type="number" id="recommendation"
+                       name="recommendation" min="0" max="10">
+            </fieldset>
+
+            <fieldset>
+                <legend>5. Additional Feedback</legend>
+
+                <label for="strengths">What did I do well?</label>
+                <textarea id="strengths" name="strengths" rows="4"></textarea>
+
+                <label for="improvements">What areas need improvement?</label>
+                <textarea id="improvements" name="improvements" rows="4"></textarea>
+
+                <label for="redflags">Were there any noticeable red flags?</label>
+                <textarea id="redflags" name="redflags" rows="4"></textarea>
+
+                <label for="favorite">What was your favorite memory?</label>
+                <textarea id="favorite" name="favorite" rows="4"></textarea>
+
+                <label for="comments">
+                    Any final comments, complaints, or unresolved grievances?
+                </label>
+                <textarea id="comments" name="comments" rows="5"></textarea>
+            </fieldset>
+
+            <button type="submit">Submit Exit Survey</button>
+
+        </form>
+    </main>
+
+    <footer>
+        <p>Department of Romantic Affairs</p>
+        <p>All feedback is appreciated. Emotional refunds are unavailable.</p>
+    </footer>
+
+</body>
+</html>
