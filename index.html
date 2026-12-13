@@ -7,38 +7,46 @@
     <title>Post-Situationship Exit Survey</title>
     <link rel="stylesheet" href="styles.css">
 </head>
+
 <body>
 
     <header>
+        <p>DEPARTMENT OF ROMANTIC AFFAIRS</p>
         <h1>Post-Situationship Exit Survey</h1>
-        <p>Department of Romantic Affairs & Emotional Quality Assurance</p>
+        <p>Emotional Quality Assurance Division</p>
+        <p>Form DRA-104 | Relationship Termination</p>
     </header>
 
     <main>
-        <form id="survey" action="https://formspree.io/f/xwlbobkg" method="POST"></form>
 
-        <input type="hidden" name="_subject" 
-       value="New Post-Situationship Exit Survey Response">
+        <form action="https://formspree.io/f/xwlbobkg" method="POST">
 
-       <input type="text" name="_gotcha" style="display:none">
+            <input type="hidden" name="_subject"
+                   value="New Situationship Exit Survey">
 
-            <p class="intro">
-                Thank you for your participation in this temporary romantic
-                arrangement. Your feedback is valuable and will be used
-                to improve future romantic endeavors.
-
-                Participation is voluntary, and responses will be delivered
-                directly to the Department of Romantic Affairs.
-            </p>
+            <div class="intro">
+                <h2>Thank you for your participation.</h2>
+                <p>
+                    As part of our ongoing commitment to romantic excellence,
+                    we invite you to evaluate your recent experience.
+                    Your feedback will assist in improving future romantic
+                    operations and identifying areas of concern.
+                </p>
+                <p>
+                    Participation is voluntary. Your responses will be
+                    submitted directly to the survey creator.
+                </p>
+            </div>
 
             <fieldset>
-                <legend>1. General Information</legend>
+                <legend>01. General Information</legend>
 
                 <label for="name">Name (Optional)</label>
-                <input type="text" id="name" name="name">
+                <input type="text" id="name" name="Name"
+                       placeholder="Anonymous">
 
                 <label for="duration">Duration of Situationship</label>
-                <select id="duration" name="duration">
+                <select id="duration" name="Duration">
                     <option value="">Select an option</option>
                     <option>Less than a week</option>
                     <option>1–4 weeks</option>
@@ -48,8 +56,11 @@
                     <option>Longer than it should have been</option>
                 </select>
 
-                <label for="status">How would you classify our relationship?</label>
-                <select id="status" name="status">
+                <label for="classification">
+                    How would you classify our relationship?
+                </label>
+
+                <select id="classification" name="Relationship Classification">
                     <option value="">Select an option</option>
                     <option>Talking stage</option>
                     <option>Casual dating</option>
@@ -58,149 +69,255 @@
                     <option>Temporary lapse in judgment</option>
                     <option>Still under investigation</option>
                 </select>
+
             </fieldset>
 
             <fieldset>
-                <legend>2. Performance Evaluation</legend>
+                <legend>02. Performance Evaluation</legend>
 
-                <p>Rate the following from 1 (Poor) to 5 (Excellent).</p>
+                <p>Evaluate the following performance indicators.</p>
 
                 <label for="communication">Communication</label>
-                <input type="range" id="communication"
-                       name="communication" min="1" max="5" value="3">
+                <select id="communication" name="Communication">
+                    <option value="">Select a rating</option>
+                    <option>1 - Poor</option>
+                    <option>2 - Below Expectations</option>
+                    <option>3 - Satisfactory</option>
+                    <option>4 - Above Expectations</option>
+                    <option>5 - Exceptional</option>
+                </select>
 
                 <label for="attraction">Physical Attraction</label>
-                <input type="range" id="attraction"
-                       name="attraction" min="1" max="5" value="3">
+                <select id="attraction" name="Physical Attraction">
+                    <option value="">Select a rating</option>
+                    <option>1 - Poor</option>
+                    <option>2 - Below Expectations</option>
+                    <option>3 - Satisfactory</option>
+                    <option>4 - Above Expectations</option>
+                    <option>5 - Exceptional</option>
+                </select>
 
                 <label for="availability">Emotional Availability</label>
-                <input type="range" id="availability"
-                       name="availability" min="1" max="5" value="3">
+                <select id="availability" name="Emotional Availability">
+                    <option value="">Select a rating</option>
+                    <option>1 - Poor</option>
+                    <option>2 - Below Expectations</option>
+                    <option>3 - Satisfactory</option>
+                    <option>4 - Above Expectations</option>
+                    <option>5 - Exceptional</option>
+                </select>
 
                 <label for="humor">Sense of Humor</label>
-                <input type="range" id="humor"
-                       name="humor" min="1" max="5" value="3">
+                <select id="humor" name="Sense of Humor">
+                    <option value="">Select a rating</option>
+                    <option>1 - Poor</option>
+                    <option>2 - Below Expectations</option>
+                    <option>3 - Satisfactory</option>
+                    <option>4 - Above Expectations</option>
+                    <option>5 - Exceptional</option>
+                </select>
 
                 <label for="dates">Quality of Dates</label>
-                <input type="range" id="dates"
-                       name="dates" min="1" max="5" value="3">
+                <select id="dates" name="Quality of Dates">
+                    <option value="">Select a rating</option>
+                    <option>1 - Poor</option>
+                    <option>2 - Below Expectations</option>
+                    <option>3 - Satisfactory</option>
+                    <option>4 - Above Expectations</option>
+                    <option>5 - Exceptional</option>
+                </select>
 
                 <label for="effort">Overall Effort</label>
-                <input type="range" id="effort"
-                       name="effort" min="1" max="5" value="3">
+                <select id="effort" name="Overall Effort">
+                    <option value="">Select a rating</option>
+                    <option>1 - Poor</option>
+                    <option>2 - Below Expectations</option>
+                    <option>3 - Satisfactory</option>
+                    <option>4 - Above Expectations</option>
+                    <option>5 - Exceptional</option>
+                </select>
+
             </fieldset>
 
             <fieldset>
-                <legend>3. Reason for Termination</legend>
+                <legend>03. Reason for Termination</legend>
 
-                <p>Please select all applicable reasons.</p>
+                <p>Select all applicable reasons.</p>
 
-                <label>
-                    <input type="checkbox" name="reason" value="commitment">
+                <label class="choice">
+                    <input type="checkbox" name="Termination Reasons"
+                           value="Fear of commitment">
                     Fear of commitment
                 </label>
 
-                <label>
-                    <input type="checkbox" name="reason" value="chemistry">
+                <label class="choice">
+                    <input type="checkbox" name="Termination Reasons"
+                           value="Lack of chemistry">
                     Lack of chemistry
                 </label>
 
-                <label>
-                    <input type="checkbox" name="reason" value="timing">
+                <label class="choice">
+                    <input type="checkbox" name="Termination Reasons"
+                           value="Right person, wrong time">
                     Right person, wrong time
                 </label>
 
-                <label>
-                    <input type="checkbox" name="reason" value="communication">
+                <label class="choice">
+                    <input type="checkbox" name="Termination Reasons"
+                           value="Poor communication">
                     Poor communication
                 </label>
 
-                <label>
-                    <input type="checkbox" name="reason" value="other-person">
+                <label class="choice">
+                    <input type="checkbox" name="Termination Reasons"
+                           value="Another candidate was selected">
                     Another candidate was selected
                 </label>
 
-                <label>
-                    <input type="checkbox" name="reason" value="expectations">
+                <label class="choice">
+                    <input type="checkbox" name="Termination Reasons"
+                           value="Failure to meet expectations">
                     Failure to meet expectations
                 </label>
 
-                <label>
-                    <input type="checkbox" name="reason" value="confusion">
+                <label class="choice">
+                    <input type="checkbox" name="Termination Reasons"
+                           value="Incompatible long-term goals">
+                    Incompatible long-term goals
+                </label>
+
+                <label class="choice">
+                    <input type="checkbox" name="Termination Reasons"
+                           value="Neither party knew what was happening">
                     Neither party knew what was happening
                 </label>
 
-                <label>
-                    <input type="checkbox" name="reason" value="other">
-                    Other
+                <label class="choice">
+                    <input type="checkbox" name="Termination Reasons"
+                           value="Budget cuts">
+                    Budget cuts
                 </label>
+
+                <label for="other">Other reasons:</label>
+                <textarea id="other" name="Other Termination Reasons"
+                          rows="3"></textarea>
+
             </fieldset>
 
             <fieldset>
-                <legend>4. Future Opportunities</legend>
+                <legend>04. Future Opportunities</legend>
 
                 <p>Would you consider reinstating this situationship?</p>
 
-                <label>
-                    <input type="radio" name="reinstatement" value="yes">
+                <label class="choice">
+                    <input type="radio" name="Reinstatement" value="Yes">
                     Yes
                 </label>
 
-                <label>
-                    <input type="radio" name="reinstatement" value="maybe">
+                <label class="choice">
+                    <input type="radio" name="Reinstatement"
+                           value="Pending further negotiations">
                     Pending further negotiations
                 </label>
 
-                <label>
-                    <input type="radio" name="reinstatement" value="no">
+                <label class="choice">
+                    <input type="radio" name="Reinstatement"
+                           value="Only under new management">
+                    Only under new management
+                </label>
+
+                <label class="choice">
+                    <input type="radio" name="Reinstatement" value="No">
                     No
                 </label>
 
-                <label>
-                    <input type="radio" name="reinstatement" value="never">
+                <label class="choice">
+                    <input type="radio" name="Reinstatement"
+                           value="Under no foreseeable circumstances">
                     Under no foreseeable circumstances
                 </label>
 
                 <label for="recommendation">
                     How likely are you to recommend me to a friend?
-                    (0–10)
                 </label>
 
-                <input type="number" id="recommendation"
-                       name="recommendation" min="0" max="10">
+                <select id="recommendation" name="Recommendation Score">
+                    <option value="">Select a score</option>
+                    <option>0 - Absolutely not</option>
+                    <option>1</option>
+                    <option>2</option>
+                    <option>3</option>
+                    <option>4</option>
+                    <option>5 - Neutral</option>
+                    <option>6</option>
+                    <option>7</option>
+                    <option>8</option>
+                    <option>9</option>
+                    <option>10 - Highly recommend</option>
+                </select>
+
             </fieldset>
 
             <fieldset>
-                <legend>5. Additional Feedback</legend>
+                <legend>05. Qualitative Feedback</legend>
 
-                <label for="strengths">What did I do well?</label>
-                <textarea id="strengths" name="strengths" rows="4"></textarea>
+                <label for="strengths">
+                    What were my greatest strengths?
+                </label>
+                <textarea id="strengths" name="Strengths" rows="4"
+                          placeholder="Positive performance indicators..."></textarea>
 
-                <label for="improvements">What areas need improvement?</label>
-                <textarea id="improvements" name="improvements" rows="4"></textarea>
+                <label for="improvements">
+                    What areas require improvement?
+                </label>
+                <textarea id="improvements" name="Areas for Improvement"
+                          rows="4"></textarea>
 
-                <label for="redflags">Were there any noticeable red flags?</label>
-                <textarea id="redflags" name="redflags" rows="4"></textarea>
+                <label for="redflags">
+                    Were there any noticeable red flags?
+                </label>
+                <textarea id="redflags" name="Red Flags" rows="4"></textarea>
 
-                <label for="favorite">What was your favorite memory?</label>
-                <textarea id="favorite" name="favorite" rows="4"></textarea>
+                <label for="greenflags">
+                    Were there any noticeable green flags?
+                </label>
+                <textarea id="greenflags" name="Green Flags" rows="4"></textarea>
+
+                <label for="memory">
+                    What was your favorite memory?
+                </label>
+                <textarea id="memory" name="Favorite Memory" rows="4"></textarea>
+
+                <label for="advice">
+                    What advice would you give my next romantic candidate?
+                </label>
+                <textarea id="advice" name="Advice" rows="4"></textarea>
 
                 <label for="comments">
-                    Any final comments, complaints, or unresolved grievances?
+                    Final comments, complaints, or unresolved grievances:
                 </label>
-                <textarea id="comments" name="comments" rows="5"></textarea>
+                <textarea id="comments" name="Final Comments" rows="5"></textarea>
+
             </fieldset>
 
-            <button type="submit" form="survey">
-    Submit Exit Survey
-</button>
+            <div class="submission">
+                <p>
+                    By submitting this survey, you acknowledge that
+                    emotional refunds and compensation for lost time
+                    are unavailable.
+                </p>
+
+                <button type="submit">Submit Exit Survey</button>
+            </div>
 
         </form>
+
     </main>
 
     <footer>
-        <p>Department of Romantic Affairs</p>
-        <p>All feedback is appreciated. Emotional refunds are unavailable.</p>
+        <p>Department of Romantic Affairs &copy; 2026</p>
+        <p>Committed to continuous romantic improvement.</p>
+        <p>All emotional liabilities remain non-refundable.</p>
     </footer>
 
 </body>
